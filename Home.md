@@ -8,4 +8,5 @@ My email is shahzada.farooq@mail.utoronto.ca
 
 * [Insights!](https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq/wiki/Insights!)
 * [Journal Template](https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq/wiki/Journal-Template)
+* [Docker Set up]()
 
