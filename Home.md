@@ -4,5 +4,7 @@ I am a 4th year student in the Bioinformatics and computational specialist progr
 
 My email is shahzada.farooq@mail.utoronto.ca
 
-[Journal](https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq/wiki/Journal)
+## Journal Pages
+
+* [Insights!](https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq/wiki/Insights!)
 
