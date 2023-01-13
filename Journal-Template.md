@@ -133,6 +133,9 @@ writeLines(mySIF, OUT)
 
 ----
 
+## References
+Steipe, B., & Isserlin, R. (2019). Your Course Journal. https://bcb420-2023.github.io/General_course_prep/journal.html
+
 {{CC-BY}}
 
 <!-- END -->
