@@ -4,7 +4,7 @@ Learn what data normalization is and why it's important. Learn to conduct data n
 ## Duration 
 Time estimated: 1 hour
 
-Time Taken: XX
+Time Taken: 1.5 hour
 
 ## Notes
 
