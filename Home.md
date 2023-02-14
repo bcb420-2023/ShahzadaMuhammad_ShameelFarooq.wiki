@@ -11,3 +11,4 @@ My email is shahzada.farooq@mail.utoronto.ca
 * [Docker Set up](https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq/wiki/Docker-Set-up)
 * [HomeWork1](https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq/wiki/HomeWork1)
 * [Finding Expression Data](https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq/wiki/Finding-Expression-Data)
+* [Data Normalisation Lecture](https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq/wiki/Data-Normalisation-Lecture)
