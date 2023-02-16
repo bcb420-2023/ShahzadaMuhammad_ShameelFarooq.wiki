@@ -12,3 +12,4 @@ My email is shahzada.farooq@mail.utoronto.ca
 * [HomeWork1](https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq/wiki/HomeWork1)
 * [Finding Expression Data](https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq/wiki/Finding-Expression-Data)
 * [Data Normalisation Lecture](https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq/wiki/Data-Normalisation-Lecture)
+* [A1](https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq/wiki/A1)
