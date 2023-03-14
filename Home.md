@@ -15,6 +15,8 @@ My email is shahzada.farooq@mail.utoronto.ca
 * [A1](https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq/wiki/A1)
 * [Annotation Source](https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq/wiki/Annotation-Source)
 * [g:profiler](https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq/wiki/g:Profiler)
+* [A2](https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq/wiki/A2)
 ## Assignments 
 
 * [A1 html](https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq/blob/main/A1.html)
+* [A2 html](https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq/blob/main/A2.html)
