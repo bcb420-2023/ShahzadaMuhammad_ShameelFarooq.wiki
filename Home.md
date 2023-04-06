@@ -22,3 +22,4 @@ My email is shahzada.farooq@mail.utoronto.ca
 
 * [A1 html](https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq/blob/main/A1.html)
 * [A2 html](https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq/blob/main/A2.html)
+* [A3 html](https://github.com/bcb420-2023/ShahzadaMuhammad_ShameelFarooq/blob/main/A3_ShahzadaMuhammadShameelFarooq.html)
